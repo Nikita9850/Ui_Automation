@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.0 on win32)" generated="2025-08-18T11:29:55.749798" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Test" source="C:\Users\Admin\PycharmProjects\pythonProjectautomation\login_test.robot">
+<test id="s1-t1" name="Myntra Login Test" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-18T11:29:56.343734" level="INFO">Opening browser 'chrome' to base url 'https://www.myntra.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-18T11:29:56.342556" elapsed="52.652826"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<msg time="2025-08-18T11:30:49.003519" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ed42e415+77285]
+	GetHandleVerifier [0x0x7ff7ed42e470+77376]
+	(No symbol) [0x0x7ff7ed1f9a6a]
+	(No symbol) [0x0x7ff7ed1d1f21]
+	(No symbol) [0x0x7ff7ed27f9be]
+	(No symbol) [0x0x7ff7ed2a0192]
+	(No symbol) [0x0x7ff7ed2783e3]
+	(No symbol) [0x0x7ff7ed241521]
+	(No symbol) [0x0x7ff7ed2422b3]
+	GetHandleVerifier [0x0x7ff7ed711efd+3107021]
+	GetHandleVerifier [0x0x7ff7ed70c29d+3083373]
+	GetHandleVerifier [0x0x7ff7ed72bedd+3213485]
+	GetHandleVerifier [0x0x7ff7ed44884e+184862]
+	GetHandleVerifier [0x0x7ff7ed45055f+216879]
+	GetHandleVerifier [0x0x7ff7ed437084+113236]
+	GetHandleVerifier [0x0x7ff7ed437239+113673]
+	GetHandleVerifier [0x0x7ff7ed41e298+11368]
+	BaseThreadInitThunk [0x0x7ffd7884e8d7+23]
+	RtlUserThreadStart [0x0x7ffd7967c34c+44]
+</msg>
+<msg time="2025-08-18T11:30:49.003519" level="FAIL">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ed42e415+77285]
+	GetHandleVerifier [0x0x7ff7ed42e470+77376]
+	(No symbol) [0x0x7ff7ed1f9a6a]
+	(No symbol) [0x0x7ff7ed1d1f21]
+	(No symbol) [0x0x7ff7ed27f9be]
+	(No symbol) [0x0x7ff7ed2a0192]
+	(No symbol) [0x0x7ff7ed2783e3]
+	(No symbol) [0x0x7ff7ed241521]
+	(No symbol) [0x0x7ff7ed2422b3]
+	GetHandleVerifier [0x0x7ff7ed711efd+3107021]
+	GetHandleVerifier [0x0x7ff7ed70c29d+3083373]
+	GetHandleVerifier [0x0x7ff7ed72bedd+3213485]
+	GetHandleVerifier [0x0x7ff7ed44884e+184862]
+	GetHandleVerifier [0x0x7ff7ed45055f+216879]
+	GetHandleVerifier [0x0x7ff7ed437084+113236]
+	GetHandleVerifier [0x0x7ff7ed437239+113673]
+	GetHandleVerifier [0x0x7ff7ed41e298+11368]
+	BaseThreadInitThunk [0x0x7ffd7884e8d7+23]
+	RtlUserThreadStart [0x0x7ffd7967c34c+44]
+</msg>
+<doc>Maximizes current browser window.</doc>
+<status status="FAIL" start="2025-08-18T11:30:48.995382" elapsed="0.225818">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ed42e415+77285]
+	GetHandleVerifier [0x0x7ff7ed42e470+77376]
+	(No symbol) [0x0x7ff7ed1f9a6a]
+	(No symbol) [0x0x7ff7ed1d1f21]
+	(No symbol) [0x0x7ff7ed27f9be]
+	(No symbol) [0x0x7ff7ed2a0192]
+	(No symbol) [0x0x7ff7ed2783e3]
+	(No symbol) [0x0x7ff7ed241521]
+	(No symbol) [0x0x7ff7ed2422b3]
+	GetHandleVerifier [0x0x7ff7ed711efd+3107021]
+	GetHandleVerifier [0x0x7ff7ed70c29d+3083373]
+	GetHandleVerifier [0x0x7ff7ed72bedd+3213485]
+	GetHandleVerifier [0x0x7ff7ed44884e+184862]
+	GetHandleVerifier [0x0x7ff7ed45055f+216879]
+	GetHandleVerifier [0x0x7ff7ed437084+113236]
+	GetHandleVerifier [0x0x7ff7ed437239+113673]
+	GetHandleVerifier [0x0x7ff7ed41e298+11368]
+	BaseThreadInitThunk [0x0x7ffd7884e8d7+23]
+	RtlUserThreadStart [0x0x7ffd7967c34c+44]
+</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2025-08-18T11:30:49.221200" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-08-18T11:30:49.221200" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-08-18T11:29:56.341398" elapsed="52.879802">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ed42e415+77285]
+	GetHandleVerifier [0x0x7ff7ed42e470+77376]
+	(No symbol) [0x0x7ff7ed1f9a6a]
+	(No symbol) [0x0x7ff7ed1d1f21]
+	(No symbol) [0x0x7ff7ed27f9be]
+	(No symbol) [0x0x7ff7ed2a0192]
+	(No symbol) [0x0x7ff7ed2783e3]
+	(No symbol) [0x0x7ff7ed241521]
+	(No symbol) [0x0x7ff7ed2422b3]
+	GetHandleVerifier [0x0x7ff7ed711efd+3107021]
+	GetHandleVerifier [0x0x7ff7ed70c29d+3083373]
+	GetHandleVerifier [0x0x7ff7ed72bedd+3213485]
+	GetHandleVerifier [0x0x7ff7ed44884e+184862]
+	GetHandleVerifier [0x0x7ff7ed45055f+216879]
+	GetHandleVerifier [0x0x7ff7ed437084+113236]
+	GetHandleVerifier [0x0x7ff7ed437239+113673]
+	GetHandleVerifier [0x0x7ff7ed41e298+11368]
+	BaseThreadInitThunk [0x0x7ffd7884e8d7+23]
+	RtlUserThreadStart [0x0x7ffd7967c34c+44]
+</status>
+</test>
+<status status="FAIL" start="2025-08-18T11:29:55.754565" elapsed="53.466635"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Test" id="s1" pass="0" fail="1" skip="0">Login Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-18T11:30:49.003519" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7ed42e415+77285]
+	GetHandleVerifier [0x0x7ff7ed42e470+77376]
+	(No symbol) [0x0x7ff7ed1f9a6a]
+	(No symbol) [0x0x7ff7ed1d1f21]
+	(No symbol) [0x0x7ff7ed27f9be]
+	(No symbol) [0x0x7ff7ed2a0192]
+	(No symbol) [0x0x7ff7ed2783e3]
+	(No symbol) [0x0x7ff7ed241521]
+	(No symbol) [0x0x7ff7ed2422b3]
+	GetHandleVerifier [0x0x7ff7ed711efd+3107021]
+	GetHandleVerifier [0x0x7ff7ed70c29d+3083373]
+	GetHandleVerifier [0x0x7ff7ed72bedd+3213485]
+	GetHandleVerifier [0x0x7ff7ed44884e+184862]
+	GetHandleVerifier [0x0x7ff7ed45055f+216879]
+	GetHandleVerifier [0x0x7ff7ed437084+113236]
+	GetHandleVerifier [0x0x7ff7ed437239+113673]
+	GetHandleVerifier [0x0x7ff7ed41e298+11368]
+	BaseThreadInitThunk [0x0x7ffd7884e8d7+23]
+	RtlUserThreadStart [0x0x7ffd7967c34c+44]
+</msg>
+</errors>
+</robot>

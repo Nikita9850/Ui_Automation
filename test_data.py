@@ -1,0 +1,7 @@
+url = "https://www.saucedemo.com"
+username = "standard_user"
+password = "secret_sauce"
+First_Name = "Nikita"
+Last_Name = "Joge"
+Postal_Code = "411014"
+Expected_Completion_Message = "Thank you for your order!"
